@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "belajar_python"
+version = "0.1.0"
+description = "Modul Python sederhana untuk belajar"
+readme = "README.md"
+authors = [{ name = "Sandy" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
